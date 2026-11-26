@@ -1,0 +1,16 @@
+# OS generated files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
+
+# Node or scratch (if any in future)
+node_modules/
+*.log

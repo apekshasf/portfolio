@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apeksha Fernando | CS Undergrad &amp; Web Solutions Builder</title>
+  <meta name="description" content="Portfolio of Apeksha Fernando - Computer Science Undergraduate at UCSC, web developer, and digital strategist building practical web solutions for businesses.">
+  <meta name="keywords" content="Apeksha Fernando, UCSC, Web Developer, Computer Science, Sri Lanka, Commercial Bank, Digital Marketing, Software Engineer">
+  <meta name="author" content="Apeksha Fernando">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="Apeksha Fernando | CS Undergrad &amp; Web Solutions Builder">
+  <meta property="og:description" content="CS Undergraduate at UCSC | Building Scalable Web Solutions &amp; Exploring Next-Gen Tech.">
+  <meta property="og:image" content="assets/images/profile.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-weight='bold' fill='%232563eb'>A</text></svg>">
+
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Ambient background glow elements -->
+  <div class="ambient-glow glow-top" aria-hidden="true"></div>
+  <div class="ambient-glow glow-middle" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Apeksha Fernando Homepage">
+        <span class="logo-accent">Apeksha</span><span class="logo-dot">.</span><span class="logo-sub">dev</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">What I Offer</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme toggle button -->
+        <button id="theme-toggle" class="icon-btn theme-toggle" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Resume download link -->
+        <a href="assets/docs/Apeksha_Fernando_Resume.pdf" class="btn btn-outline btn-sm nav-resume" target="_blank" rel="noopener noreferrer">
+          <span>Resume</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+
+        <!-- Mobile hamburger toggle -->
+        <button id="menu-toggle" class="icon-btn menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span>Available for freelance projects &amp; collaborations</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Apeksha Fernando</span>
+          </h1>
+
+          <p class="hero-headline">
+            CS Undergraduate at UCSC | Building Scalable Web Solutions &amp; Exploring Next-Gen Tech
+          </p>
+
+          <p class="hero-description">
+            Bridging strong Computer Science fundamentals with certified digital marketing expertise. I build modern, high-performance web applications that help businesses streamline operations and win more customers.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#services" class="btn btn-primary">
+              <span>What I Offer</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="assets/docs/Apeksha_Fernando_Resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download CV</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/apekshasf" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/apekshaf/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+            </a>
+            <a href="mailto:apeksha.builds@gmail.com" class="social-icon" aria-label="Send Email">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+            <span class="social-location">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Gampaha &amp; Colombo, Sri Lanka
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="profile-frame">
+            <div class="profile-glow"></div>
+            <img src="assets/images/profile.jpg" alt="Apeksha Fernando" class="profile-img" loading="eager">
+            <div class="floating-badge badge-top">
+              <span class="badge-icon">🎓</span>
+              <span>UCSC '28</span>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <span class="badge-icon">⚡</span>
+              <span>Web Builder</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Driven by Curiosity, Built for Impact</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-col">
+            <div class="card about-card">
+              <p class="about-lead">
+                Hi, I'm <strong>Apeksha Fernando</strong> — an aspiring software engineer and Computer Science undergraduate at the <strong>University of Colombo School of Computing (UCSC)</strong>, with a strong foundation built through 13 years at <strong>St. Joseph's College, Colombo</strong>.
+              </p>
+              <p>
+                I don't just study code; I love using it to solve real-world problems. My current focus is on developing robust, modern web applications that help businesses streamline their operations and grow their digital presence.
+              </p>
+              <p>
+                Beyond full-stack web development, I am deeply curious about the frontiers of tech — specifically <strong>AI automation, cybersecurity, blockchain, and quantum computing</strong>.
+              </p>
+              <p class="about-closing">
+                Whether I'm writing foundational C/C++ or engineering responsive web applications with JavaScript and Python, I bring curiosity, discipline, and a builder's mindset to everything I create.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-stats-col">
+            <div class="stat-card">
+              <div class="stat-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div class="stat-info">
+                <h3>UCSC Undergrad</h3>
+                <p>B.Sc. in Computer Science (2024–2028)</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+              </div>
+              <div class="stat-info">
+                <h3>Commercial Bank Experience</h3>
+                <p>Banking operations, client relations &amp; onboarding</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="7"></circle>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                </svg>
+              </div>
+              <div class="stat-info">
+                <h3>Dual Marketing Certified</h3>
+                <p>Google &amp; HubSpot Academy credentials</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                </svg>
+              </div>
+              <div class="stat-info">
+                <h3>Josephian Prefect &amp; Leader</h3>
+                <p>Discipline, team leadership &amp; athletic excellence</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT I OFFER / SERVICES SECTION -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Value Proposition</span>
+          <h2 class="section-title">What I Build for Businesses</h2>
+          <p class="section-subtitle">
+            Combining rigorous software development with proven marketing principles to build digital products that drive real revenue.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-badge">01</div>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="service-title">Custom Web Applications</h3>
+            <p class="service-desc">
+              Tailor-made, responsive web apps designed to fit your unique business operations. From interactive customer portals to lightweight internal management tools.
+            </p>
+            <ul class="service-features">
+              <li>Responsive mobile-first interfaces</li>
+              <li>Clean JavaScript &amp; Python backends</li>
+              <li>Secure SQL database integration</li>
+            </ul>
+          </div>
+
+          <div class="service-card featured-service">
+            <div class="service-badge">02</div>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                <polyline points="17 6 23 6 23 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="service-title">High-Converting Landing Pages</h3>
+            <p class="service-desc">
+              Websites backed by Google &amp; HubSpot inbound marketing principles. Designed not just to look sleek, but to rank on Google and convert casual visitors into paying leads.
+            </p>
+            <ul class="service-features">
+              <li>On-page SEO &amp; lightning-fast loading</li>
+              <li>Clear conversion paths &amp; lead forms</li>
+              <li>Analytics-ready architecture</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-badge">03</div>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Business Workflow Automation</h3>
+            <p class="service-desc">
+              Automating repetitive tasks, customer inquiries, and documentation workflows using modern Python automation scripts and AI tools.
+            </p>
+            <ul class="service-features">
+              <li>Repetitive manual task reduction</li>
+              <li>CRM &amp; spreadsheet integration</li>
+              <li>Customer communication automations</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Technical Arsenal</span>
+          <h2 class="section-title">Languages, Tools &amp; Research Horizons</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <div class="card skill-group-card">
+            <div class="skill-group-header">
+              <span class="group-icon">💻</span>
+              <div>
+                <h3>Programming &amp; Web</h3>
+                <p>Core development languages</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-blue">C</span>
+              <span class="tag tag-blue">C++</span>
+              <span class="tag tag-blue">Python</span>
+              <span class="tag tag-blue">JavaScript</span>
+              <span class="tag tag-blue">SQL / MySQL</span>
+              <span class="tag tag-blue">HTML5</span>
+              <span class="tag tag-blue">CSS3</span>
+            </div>
+          </div>
+
+          <!-- Tools & Platforms -->
+          <div class="card skill-group-card">
+            <div class="skill-group-header">
+              <span class="group-icon">🛠️</span>
+              <div>
+                <h3>Tools &amp; Infrastructure</h3>
+                <p>Engineering &amp; productivity stack</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-slate">Git &amp; GitHub</span>
+              <span class="tag tag-slate">VS Code</span>
+              <span class="tag tag-slate">Linux Environment</span>
+              <span class="tag tag-slate">MySQL Workbench</span>
+              <span class="tag tag-slate">MS Office / Excel</span>
+            </div>
+          </div>
+
+          <!-- Emerging Tech Horizons -->
+          <div class="card skill-group-card skill-highlight-card">
+            <div class="skill-group-header">
+              <span class="group-icon">🚀</span>
+              <div>
+                <h3>Frontier Research &amp; Interests</h3>
+                <p>Actively exploring &amp; experimenting</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-glow">AI Automation</span>
+              <span class="tag tag-glow">Cybersecurity</span>
+              <span class="tag tag-glow">Blockchain &amp; Crypto</span>
+              <span class="tag tag-glow">Quantum Computing</span>
+              <span class="tag tag-glow">Full-Stack Architecture</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & PROOF SECTION -->
+    <section id="certifications" class="section cert-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Verified Proof</span>
+          <h2 class="section-title">Certifications &amp; Credentials</h2>
+          <p class="section-subtitle">
+            Click on any credential to view the verified full-resolution certificate.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <!-- HubSpot Certificate -->
+          <div class="card cert-card" onclick="openCertModal('assets/images/cert-hubspot.jpg', 'HubSpot Academy - Digital Marketing Certified')">
+            <div class="cert-preview">
+              <img src="assets/images/cert-hubspot.jpg" alt="HubSpot Academy Digital Marketing Certificate" loading="lazy">
+              <div class="cert-overlay">
+                <span class="zoom-btn">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Inspect Certificate
+                </span>
+              </div>
+            </div>
+            <div class="cert-details">
+              <div class="cert-issuer">HubSpot Academy</div>
+              <h3 class="cert-name">Digital Marketing Certified</h3>
+              <p class="cert-description">
+                Verified proficiency in inbound marketing methodology, search engine optimization, audience engagement, content strategy, and web optimization.
+              </p>
+              <div class="cert-meta">
+                <span class="meta-item">Issued: Oct 2024</span>
+                <span class="meta-item">Valid: Nov 2025</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Digital Marketing Certificate -->
+          <div class="card cert-card" onclick="openCertModal('assets/images/cert-google.jpg', 'Google - Fundamentals of Digital Marketing')">
+            <div class="cert-preview">
+              <img src="assets/images/cert-google.jpg" alt="Google Fundamentals of Digital Marketing Certificate" loading="lazy">
+              <div class="cert-overlay">
+                <span class="zoom-btn">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Inspect Certificate
+                </span>
+              </div>
+            </div>
+            <div class="cert-details">
+              <div class="cert-issuer">Google</div>
+              <h3 class="cert-name">Fundamentals of Digital Marketing</h3>
+              <p class="cert-description">
+                Certified in digital business strategy, search engine marketing, web analytics, email marketing, and online presence expansion.
+              </p>
+              <div class="cert-meta">
+                <span class="meta-item">Completed: Oct 9, 2024</span>
+                <span class="meta-item">ID: 336144513</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & LEADERSHIP SECTION -->
+    <section id="experience" class="section exp-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Track Record</span>
+          <h2 class="section-title">Experience &amp; Leadership</h2>
+        </div>
+
+        <div class="timeline-container">
+          <!-- University of Colombo -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">B.Sc. in Computer Science (Undergraduate)</h3>
+                  <div class="timeline-org">University of Colombo School of Computing (UCSC)</div>
+                </div>
+                <div class="timeline-period">2024 – 2028</div>
+              </div>
+              <p class="timeline-body">
+                Currently reading for a Bachelor of Science in Computer Science at Sri Lanka's leading computing faculty. Developing deep competency in algorithm design, data structures, low-level architecture, systems programming, and mathematics.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Algorithms</span>
+                <span class="timeline-tag">C/C++</span>
+                <span class="timeline-tag">Data Structures</span>
+                <span class="timeline-tag">SQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Commercial Bank Internship -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Banking Intern</h3>
+                  <div class="timeline-org">Commercial Bank of Ceylon PLC — Weliweriya Branch</div>
+                </div>
+                <div class="timeline-period">June 2024 – Feb 2025</div>
+              </div>
+              <p class="timeline-body">
+                Gained valuable hands-on corporate experience in banking operations and customer onboarding. Managed client documentation and delivered high-standard front-office service under strict regulatory compliance.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Client Service</span>
+                <span class="timeline-tag">Corporate Operations</span>
+                <span class="timeline-tag">Compliance</span>
+                <span class="timeline-tag">Documentation</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- St. Joseph's College -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">13 Years of Excellence &amp; School Prefect</h3>
+                  <div class="timeline-org">St. Joseph's College, Colombo 10</div>
+                </div>
+                <div class="timeline-period">Grades 1 – 13</div>
+              </div>
+              <p class="timeline-body">
+                Appointed as <strong>School Prefect</strong>, upholding discipline, integrity, and student administration. Served as <strong>Captain of the Under-13 Cricket Team</strong>. Completed G.C.E. Advanced Level in Physical Science Stream (Chemistry A, Maths B, Physics B) and achieved <strong>9 Distinctions (A's)</strong> in G.C.E. Ordinary Level.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Leadership</span>
+                <span class="timeline-tag">Prefect Body</span>
+                <span class="timeline-tag">Cricket Captain</span>
+                <span class="timeline-tag">Academic Excellence</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Extracurricular & Societies -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Societies, Athletics &amp; Organizing</h3>
+                  <div class="timeline-org">University of Colombo &amp; Community</div>
+                </div>
+                <div class="timeline-period">Active</div>
+              </div>
+              <ul class="timeline-list">
+                <li><strong>IEEE Event Organizing Committee (MLOpsidian):</strong> Contributed to organizing and coordinating high-impact technical events for computing students.</li>
+                <li><strong>University of Colombo Baseball Team:</strong> Active collegiate athlete representing the university.</li>
+                <li><strong>Computer Science &amp; Robotics Societies:</strong> Engaged in peer learning, innovation workshops, and technical discussions.</li>
+                <li><strong>Catholic Students' Movement (UOC):</strong> Community building and social service initiatives.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / HIRE ME SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-header">
+            <span class="section-tag">Let's Connect</span>
+            <h2 class="contact-title">Have a Project or Opportunity in Mind?</h2>
+            <p class="contact-desc">
+              Whether you need a modern web application for your business, want to collaborate on a tech project, or are looking for a dedicated software developer, my inbox is always open.
+            </p>
+          </div>
+
+          <div class="contact-details-grid">
+            <div class="contact-method">
+              <div class="method-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="method-info">
+                <span class="method-label">Direct Email</span>
+                <div class="email-copy-wrapper">
+                  <a href="mailto:apeksha.builds@gmail.com" class="method-value" id="email-address">apeksha.builds@gmail.com</a>
+                  <button id="copy-email-btn" class="copy-btn" title="Copy to clipboard" aria-label="Copy email">
+                    <svg class="copy-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <svg class="check-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span id="copy-status" class="copy-status">Copy</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="method-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="method-info">
+                <span class="method-label">Base Location</span>
+                <span class="method-value">Gampaha / Colombo, Sri Lanka</span>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="method-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </div>
+              <div class="method-info">
+                <span class="method-label">Professional Network</span>
+                <a href="https://www.linkedin.com/in/apekshaf/" target="_blank" rel="noopener noreferrer" class="method-link">
+                  linkedin.com/in/apekshaf ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="method-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+              </div>
+              <div class="method-info">
+                <span class="method-label">Code Repositories</span>
+                <a href="https://github.com/apekshasf" target="_blank" rel="noopener noreferrer" class="method-link">
+                  github.com/apekshasf ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:apeksha.builds@gmail.com?subject=Inquiry%20regarding%20Web%20Development%20Project" class="btn btn-primary btn-lg">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+              <span>Send Me an Email</span>
+            </a>
+            <a href="assets/docs/Apeksha_Fernando_Resume.pdf" class="btn btn-secondary btn-lg" target="_blank" rel="noopener noreferrer">
+              <span>View Full Resume (PDF)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <span class="footer-brand">Apeksha Fernando</span>
+        <span class="footer-copy">© 2026. Built with modern HTML5, CSS3 &amp; JavaScript.</span>
+      </div>
+      <div class="footer-right">
+        <a href="#hero" class="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL FOR CERTIFICATES -->
+  <div id="cert-modal" class="cert-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" onclick="closeCertModal()"></div>
+    <div class="modal-container">
+      <div class="modal-header">
+        <h4 id="modal-title" class="modal-title">Certificate Preview</h4>
+        <button class="modal-close-btn" onclick="closeCertModal()" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <img id="modal-img" src="" alt="Verified Certificate" class="modal-image">
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
